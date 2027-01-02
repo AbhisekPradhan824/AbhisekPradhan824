@@ -37,7 +37,7 @@
 
 | Layer | Technologies |
 |-------|--------------|
-| **Backend &amp; Core Java** | `Java` · `Core &amp; Advanced Java` · `JDBC` · `Servlets` · `JSP` · `Spring Core` · `Spring Boot` (JPA, Mail, Redis &amp; Kafka in-context) · `Swagger / OpenAPI` |
+| **Backend &amp; Core Java** | `Java` · `Core & Advanced Java` · `JDBC` · `Servlets` · `JSP` · `Spring Core` · `Spring Boot` (JPA, MVC, REST, Scheduling, Mail, OoAuth2.0, Redis &amp; Kafka in-context) · `Swagger / OpenAPI` |
 | **Frontend** | `React 18/19` · `TypeScript` · `JavaScript` · `HTML5` · `CSS3` · `Tailwind CSS` · `Bootstrap` · `jQuery` |
 | **Databases** | `MySQL` · `Oracle` · `MongoDB` |
 | **Build, Runtime &amp; Messaging** | `Maven` · `Gradle` · `Apache Tomcat` · `Apache ActiveMQ` |
